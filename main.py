@@ -2,13 +2,12 @@ from config import *
 from motor import *
 from time import sleep
 import cv2
-import threading
 from gpiozero import Motor
 from picamera2 import Picamera2
 from ultralytics import YOLO
 
 # Initialize motor control (adjust GPIO pins as needed)
-motor = Motor(forward=motor1_en4, backward=motor1_en4)
+motor = Motor(forward=motor1_en4, backward=motor1_en3)
 
 
 
@@ -28,7 +27,7 @@ while True:
 
     # Check if any person is detected
     if results[0].boxes:
-        threading.Thread(target=move(forward=True,motor=motor), daemon=True).start()  # Move motor in a separate thread
+        move(forward=True, motor=motor)
     else:
         stop(motor)  
     annotated_frame = results[0].plot()
@@ -46,4 +45,5 @@ while True:
     if cv2.waitKey(1) == ord("q"):
         break
 
+stop(motor)
 cv2.destroyAllWindows()
