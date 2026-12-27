@@ -4,7 +4,7 @@ A Raspberry Pi robot that looks for people with its camera. When it sees a perso
 
 ![How the robot works](docs/how-it-works.png)
 
-This is a fork of [abdelrhmanmahdY/smart-robot](https://github.com/abdelrhmanmahdY/smart-robot).
+This is a fork of [abdelrhmanmahdY/smart_robot](https://github.com/abdelrhmanmahdY/smart_robot).
 
 ## What it does
 
