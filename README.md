@@ -63,6 +63,11 @@ python objectdetection.py
 | `config.py` | The pin numbers |
 | `objectdetection.py` | Camera and model only, finds all kinds of objects |
 
+## Team
+
+- Abdelrahman Mahdy
+- Mohamed Ahmed
+
 ## License
 
 [MIT](LICENSE)
