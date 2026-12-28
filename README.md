@@ -68,6 +68,18 @@ python objectdetection.py
 - Abdelrahman Mahdy
 - Mohamed Ahmed
 
+## My part
+
+I am Mohamed Ahmed. I made the mobile page that controls the robot, with Flutter and Dart. The app is not in this repository.
+
+## What I fixed in this fork
+
+- **Motor pins:** the two directions of the motor used the same pin, so the robot could not start. Now each direction has its own pin.
+- **Stopping:** the motor now stops when you close the program.
+- **Setup:** added `requirements.txt`, the wiring table and the steps to run the robot.
+
+I tested the fixes with simulated hardware, not on the real robot.
+
 ## License
 
 [MIT](LICENSE)
